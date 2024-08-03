@@ -5,6 +5,9 @@ This is an overview over most of my modifications to Anduril. *Some branches may
 
 ## Maintained patches
 
+- **[lockout-manual-memory](https://github.com/SammysHP/anduril/tree/lockout-manual-memory)**<br>
+  Reset to manual memory when entering lockout. This ensures that the light has a consistent state when entering lockout.
+
 - **[more-aux-patterns](https://github.com/SammysHP/anduril/tree/more-aux-patterns)**<br>
   Add more aux LED patterns like short low intensity blinks, short high intensity blinks or no aux LEDs at all (but keep the switch LED enabled). Works for classic and RGB aux LEDs. Also fixes some edge cases of aux handling.
 
