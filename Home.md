@@ -1,4 +1,4 @@
-# flashlight-firmware git mirror
+# Anduril firmware repository
 
 ## What is this repository?
 
