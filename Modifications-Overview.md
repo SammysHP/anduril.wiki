@@ -5,6 +5,9 @@ This is an overview over most of my modifications to Anduril. *Some branches may
 
 ## Maintained patches
 
+- **[more-aux-patterns](https://github.com/SammysHP/anduril/tree/more-aux-patterns)**<br>
+  Add more aux LED patterns like short low intensity blinks, short high intensity blinks or no aux LEDs at all (but keep the switch LED enabled). Works for classic and RGB aux LEDs. Also fixes some edge cases of aux handling.
+
 - **[ramp-border-delay](https://github.com/SammysHP/anduril/tree/ramp-border-delay)**<br>
   You have noticed the blip when ramping up and down on some lights, right? It marks the switchover from one to the other channel. But it's almost impossible to stop right at the threshold. Well, this patch adds a little pause at the switchover so that you can stay at the maximum level of that channel. Pull request [ToyKeeper/anduril!17](https://github.com/ToyKeeper/anduril/pull/17).
 
