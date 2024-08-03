@@ -5,12 +5,16 @@ This is an overview over most of my modifications to Anduril. *Some branches may
 
 ## Maintained patches
 
-- **[momentary-turbo](https://github.com/SammysHP/anduril/tree/momentary-turbo)**<br>
-  Allow to use turbo in momentary mode (5C).
-- **[more-smooth-steps](https://github.com/SammysHP/anduril/tree/more-smooth-steps)**<br>
-  Smooth on/off at more places that were missed during the initial implementation.
 - **[ramp-border-delay](https://github.com/SammysHP/anduril/tree/ramp-border-delay)**<br>
-  You have noticed the blip when ramping up and down on some lights, right? It marks the switchover from one to the other channel. But it's almost impossible to stop right at the threshold. Well, this patch adds a little pause at the switchover so that you can stay at the maximum level of that channel.
+  You have noticed the blip when ramping up and down on some lights, right? It marks the switchover from one to the other channel. But it's almost impossible to stop right at the threshold. Well, this patch adds a little pause at the switchover so that you can stay at the maximum level of that channel. Pull request [ToyKeeper/anduril!17](https://github.com/ToyKeeper/anduril/pull/17).
+
+
+## Obsolete
+
+- **[momentary-turbo](https://github.com/SammysHP/anduril/tree/momentary-turbo)**<br>
+  Allow to use turbo in momentary mode (5C). Now included in Anduril 2.
+- **[more-smooth-steps](https://github.com/SammysHP/anduril/tree/more-smooth-steps)**<br>
+  Smooth on/off at more places that were missed during the initial implementation. Now partially merged into upstream. For the second part see [ToyKeeper/anduril!21](https://github.com/ToyKeeper/anduril/pull/21).
 
 
 ## More
